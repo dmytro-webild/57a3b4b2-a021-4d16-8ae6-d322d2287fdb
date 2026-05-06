@@ -197,7 +197,7 @@ export default function LandingPage() {
       <ContactCTA
       useInvertedBackground={false}
       background={{
-        variant: "glowing-orb"}}
+        variant: "plain"}}
       tag="Contact Us"
       title="Start Your Fitness Journey Today"
       description="Visit us at ميدان الألف مسكن، المطار، قسم عين شمس، القاهرة. We are open daily from 6 AM to 12 AM. Book a free trial and meet our team."
